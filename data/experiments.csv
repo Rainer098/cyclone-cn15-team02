@@ -1,1 +1,7 @@
-run_id,date,series,regime,fan_setting,Q_m3_min,dP_Pa,m_feed_g,m_coll_g,m_residue_g,m_walls_g,eta,T_C,instruments,notes,video_id
+experiment_id,started_at,time_precision,description,raw_data,video_ids
+EXP-00,2026-12-19,approximate,Пробный запуск и наладка стенда,data/raw/,VID-01
+EXP-01,2026-12-19,approximate,Режим 1 U_set=4.50 В 3 прогона,data/raw/exp-01.csv,
+EXP-02,2026-12-19,approximate,Режим 2 U_set=5.25 В 3 прогона,data/raw/exp-02.csv,
+EXP-03,2026-12-19,approximate,Режим 3 U_set=6.00 В 3 прогона,data/raw/exp-03.csv,
+EXP-04,2026-12-19,approximate,Режим 4 U_set=6.75 В 3 прогона,data/raw/exp-04.csv,VID-02
+EXP-05,2026-12-19,approximate,Режим 5 U_set=7.50 В 3 прогона,data/raw/exp-05.csv,
