@@ -18,19 +18,18 @@
 | Тюмеров Виталий | @yuoptit | участие в проведении опытов |
 | Все участники | — | проведение опытов 19.12.2026 |
 
-## Материалы
 | Что | Где | Статус |
 |---|---|---|
-| Прогноз до сборки | [analysis/forecast.md](analysis/forecast.md) | готово |
-| Рабочая гипотеза | analysis/hypothesis.md | создать |
+| Прогноз до сборки | [analysis/forecast.md](analysis/forecast.md) | ранний вариант, не принят |
+| Рабочая гипотеза | [analysis/hypothesis.md](analysis/hypothesis.md) | готово |
 | Декларация об ИИ | [AI_USAGE.md](AI_USAGE.md) | готово |
-| Реестр экспериментов | [data/experiments.csv](data/experiments.csv) | заготовка |
-| Описание данных | data/README.md | создать |
-| Первичные данные | data/raw/ | заполнить по журналу |
-| Фото макета | media/photos/ | загрузить |
-| Видео прогона | media/video_registry.md | создать |
+| Реестр экспериментов | [data/experiments.csv](data/experiments.csv) | готово |
+| Описание данных | [data/README.md](data/README.md) | готово |
+| Первичные данные | [data/raw/](data/raw/) | готово, 5 x 3 прогона |
+| Расчёт Q и eta | [analysis/calc_q.md](analysis/calc_q.md) | готово |
+| Фото макета | [media/photos/](media/photos/) | готово |
+| Видео прогона | [media/video_registry.md](media/video_registry.md) | VID-01 готово, VID-02 доснять |
 | Отчёт PDF + LaTeX | report/ | неделя 3 |
-
 ## Отсутствующие компоненты
 hardware/models/ — 3D-модели не разрабатывались, конструкция из бумаги по развёрткам кейса.
 software/firmware/ — прошивка Arduino не разрабатывалась.
