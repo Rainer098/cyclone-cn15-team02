@@ -1,1 +1,3 @@
-# Внешние Python-зависимости отсутствуют.
+numpy
+scipy
+matplotlib
