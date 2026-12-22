@@ -20,8 +20,7 @@
 
 | Что | Где | Статус |
 |---|---|---|
-| Прогноз до сборки | [analysis/forecast.md](analysis/forecast.md) | ранний вариант, не принят |
-| Рабочая гипотеза | [analysis/hypothesis.md](analysis/hypothesis.md) | готово |
+| Гипотеза | [analysis/hypothesis.md](analysis/hypothesis.md) | готово |
 | Декларация об ИИ | [AI_USAGE.md](AI_USAGE.md) | готово |
 | Реестр экспериментов | [data/experiments.csv](data/experiments.csv) | готово |
 | Описание данных | [data/README.md](data/README.md) | готово |
