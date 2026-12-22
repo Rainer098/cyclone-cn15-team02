@@ -27,10 +27,11 @@
 | Описание данных | [data/README.md](data/README.md) | готово |
 | Первичные данные | [data/raw/](data/raw/) | готово, 5 x 3 прогона |
 | Расчёт Q и eta | [analysis/calc_q.md](analysis/calc_q.md) | готово |
+| Стат. анализ модели (МНК, ДИ, теория) | [analysis/model.py](analysis/model.py) | готово |
 | Фото макета | [media/photos/](media/photos/) | готово |
 | Видео прогона | [media/video_registry.md](media/video_registry.md) | VID-01 готово, VID-02 готово |
 | Отчёт PDF + LaTeX | [report/report.pdf](report/report.pdf) | готово |
-| Стат. анализ модели (МНК, ДИ, теория) | [analysis/model.py](analysis/model.py) | готово |
+
 ## Отсутствующие компоненты
 hardware/models/ — 3D-модели не разрабатывались, конструкция из бумаги по развёрткам кейса.
 software/firmware/ — прошивка Arduino не разрабатывалась.
