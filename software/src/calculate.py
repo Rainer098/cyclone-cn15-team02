@@ -2,7 +2,7 @@ import numpy as np,pandas as pd,matplotlib.pyplot as plt
 from scipy.stats import t
 from pathlib import Path
 p=Path(__file__).parent
-raw=pd.concat([pd.read_csv(f) for f in sorted(p.parent.glob('exp-0*.csv'))]);g=raw.groupby('U_set_V');x=g.v_anem_m_s.mean().to_numpy();y=g.collection_pct.mean().to_numpy();h=t.ppf(.975,2)/np.sqrt(3);ex=h*g.v_anem_m_s.std().to_numpy();ey=h*g.collection_pct.std().to_numpy();R=.0205;L=.093;S=np.pi*R**2;A=.029*.080;mu=1.81e-5;rho = 600.0;d=20e-6;K=rho*d*d*L*S/(9*mu*R**2*A);f=lambda v:100*(-np.expm1(-K*v));z=np.linspace(0,8.5,500);a,b=np.polyfit(x,y,1);r2=1-((y-a*x-b)**2).sum()/((y-y.mean())**2).sum();diff=f(x)-y
+raw=pd.concat([pd.read_csv(f) for f in sorted((Path(__file__).resolve().parents[2] / 'data' / 'raw').glob('exp-0*.csv'))]);g=raw.groupby('U_set_V');x=g.v_anem_m_s.mean().to_numpy();y=g.collection_pct.mean().to_numpy();h=t.ppf(.975,2)/np.sqrt(3);ex=h*g.v_anem_m_s.std().to_numpy();ey=h*g.collection_pct.std().to_numpy();R=.0205;L=.093;S=np.pi*R**2;A=.029*.080;mu=1.81e-5;rho = 600.0;d=20e-6;K=rho*d*d*L*S/(9*mu*R**2*A);f=lambda v:100*(-np.expm1(-K*v));z=np.linspace(0,8.5,500);a,b=np.polyfit(x,y,1);r2=1-((y-a*x-b)**2).sum()/((y-y.mean())**2).sum();diff=f(x)-y
 print(K,a,b,r2,abs(diff).mean(),np.sqrt(np.mean(diff**2)));print(np.c_[x,y,f(x),diff,ex,ey]);print('Re',1.2*d*(rho*d*d/(18*mu)*8**2/R)/mu)
 pd.DataFrame(dict(U=g.size().index,v=x,eta=y,CI_v=ex,CI_eta=ey,theory=f(x),difference=diff)).to_csv(p/'summary.csv',index=False)
 for name in ['theory','comparison','empirical']:
