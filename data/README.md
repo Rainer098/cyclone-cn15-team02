@@ -23,5 +23,5 @@
   (указана уставка БП; регулятор ШИМ, среднее напряжение ниже уставки).
 
 ## Производные величины
-Q_m3_min = v * 23,2 см2; eta = collection_pct / 100.
+Q_m3_min = v * 0,00232 * 60; eta = collection_pct / 100.
 Расчёт: analysis/calc_q.md, data/processed/.
