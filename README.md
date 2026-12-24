@@ -55,3 +55,5 @@
 ```bash
 pip install -r requirements.txt
 python software/src/calculate.py
+```
+Итоговый коммит: 79e4c429c0f5ca5d2f5b35382d3f4c03e00bba5b
